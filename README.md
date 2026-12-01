@@ -15,7 +15,7 @@
 
 <a href="https://moonlitstudio.online">portfolio</a>
 &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/abhishek-satarkar-9742">linkedin</a>
+<a href="https://www.linkedin.com/in/abhishek-satarkar">linkedin</a>
 &nbsp;·&nbsp;
 <a href="mailto:abhisheksatarkar098@gmail.com">email</a>
 &nbsp;·&nbsp;
